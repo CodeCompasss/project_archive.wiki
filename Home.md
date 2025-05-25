@@ -1,5 +1,5 @@
 <h3>🏠 Home</h3>
-<p>Welcome to the <strong>Next.js Web App</strong> Wiki!</p>
+<p>Welcome to the <strong>Project archive docs</strong> Wiki!</p>
 <p>This app uses:</p>
 <ul>
 <li>
