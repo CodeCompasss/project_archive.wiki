@@ -11,10 +11,7 @@ This fullstack web application is built with:
 ## 📌 Wiki Navigation
 
 - [Getting Started](Getting-Started.md)
-- [Project Structure](Project-Structure.md)
 - [Tech Stack](Tech-Stack.md)
 - [Environment Setup](Environment-Setup.md)
-- [API Routes](API-Routes.md)
 - [Docker Guide](Docker-Guide.md)
-- [Changelog](Changelog.md)
 - [FAQ](FAQ.md)
